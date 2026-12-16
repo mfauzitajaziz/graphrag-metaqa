@@ -1,0 +1,41 @@
+no,id,konfigurasi,jawaban_model,token_masuk,token_keluar,jumlah_triple,finish_reason
+1,1hop-test-01824,tanpa_rag,unknown,72,2,0,stop
+1,1hop-test-01824,graphrag_k1,Richard Basehart|Cyd Charisse|Barry Sullivan|Audrey Totter,120,18,4,stop
+1,1hop-test-01824,graphrag_k2,Richard Basehart|Cyd Charisse|Barry Sullivan|Audrey Totter,437,18,29,stop
+1,1hop-test-01824,graphrag_k3,Richard Basehart|Cyd Charisse|Barry Sullivan|Audrey Totter,1162,18,87,stop
+2,1hop-test-00409,tanpa_rag,unknown,75,2,0,stop
+2,1hop-test-00409,graphrag_k1,Fever,91,3,1,stop
+2,1hop-test-00409,graphrag_k2,Fever,123,3,4,stop
+2,1hop-test-00409,graphrag_k3,Fever,195,3,10,stop
+3,1hop-test-04508,tanpa_rag,unknown,74,2,0,stop
+3,1hop-test-04508,graphrag_k1,Drama,88,3,1,stop
+3,1hop-test-04508,graphrag_k2,Drama,88,3,1,stop
+3,1hop-test-04508,graphrag_k3,Drama,88,3,1,stop
+4,2hop-test-04012,tanpa_rag,unknown,74,2,0,stop
+4,2hop-test-04012,graphrag_k1,unknown,87,2,1,stop
+4,2hop-test-04012,graphrag_k2,Hossein Amini,97,6,2,stop
+4,2hop-test-04012,graphrag_k3,Hossein Amini,151,6,6,stop
+5,2hop-test-03657,tanpa_rag,unknown,77,2,0,stop
+5,2hop-test-03657,graphrag_k1,unknown,95,2,1,stop
+5,2hop-test-03657,graphrag_k2,unknown,122,2,3,stop
+5,2hop-test-03657,graphrag_k3,unknown,122,2,3,stop
+6,2hop-test-02286,tanpa_rag,unknown,78,2,0,stop
+6,2hop-test-02286,graphrag_k1,unknown,195,2,8,stop
+6,2hop-test-02286,graphrag_k2,Julie Andrews | James Garner | James Coburn | Melvyn Douglas | George C. Scott | Ernest Borgnine | Bette Davis | Debbie Reynolds | Barry Fitzgerald | Clint Eastwood | Lee Marvin | Jean Seberg | Robert Duvall | Faye Dunaway | William Holden | Peter Finch | William Hurt | Bob Balaban | Charles Haid | Blair Brown,466,76,30,stop
+6,2hop-test-02286,graphrag_k3,Julie Andrews|James Garner|James Coburn|Melvyn Douglas|George C. Scott|Clint Eastwood|Lee Marvin|Jean Seberg|Robert Duvall|Faye Dunaway|William Holden|Peter Finch|William Hurt|Bob Balaban|Charles Haid|Blair Brown,3833,64,300,stop
+7,3hop-test-12066,tanpa_rag,unknown,83,2,0,stop
+7,3hop-test-12066,graphrag_k1,Alain Resnais,138,6,3,stop
+7,3hop-test-12066,graphrag_k2,Alain Resnais,318,6,17,stop
+7,3hop-test-12066,graphrag_k3,Alain Resnais,445,6,27,stop
+8,3hop-test-01679,tanpa_rag,unknown,78,2,0,stop
+8,3hop-test-01679,graphrag_k1,unknown,155,2,7,stop
+8,3hop-test-01679,graphrag_k2,unknown,471,2,35,stop
+8,3hop-test-01679,graphrag_k3,unknown,1505,2,130,stop
+9,2hop-test-12946,tanpa_rag,unknown,74,2,0,stop
+9,2hop-test-12946,graphrag_k1,unknown,134,2,5,stop
+9,2hop-test-12946,graphrag_k2,2004|2008|2014|2009|2011,205,25,10,stop
+9,2hop-test-12946,graphrag_k3,2004|2008|2014|2009|2011,205,25,10,stop
+10,2hop-test-02696,tanpa_rag,unknown,78,2,0,stop
+10,2hop-test-02696,graphrag_k1,unknown,104,2,2,stop
+10,2hop-test-02696,graphrag_k2,Julia | Spider-Man 2 | The Amazing Spider-Man | The Sterile Cuckoo | Paper Moon | Bogus | Nuts | The Effect of Gamma Rays on Man-in-the-Moon Marigolds | Spider-Man 3 | White Palace | Other People's Money | Unfaithful | Gambit,274,64,15,stop
+10,2hop-test-02696,graphrag_k3,Julia | Spider-Man 2 | The Amazing Spider-Man | The Sterile Cuckoo | Paper Moon | Bogus | Nuts | The Effect of Gamma Rays on Man-in-the-Moon Marigolds | Spider-Man 3 | White Palace | Other People's Money | Unfaithful | Gambit,538,64,37,stop

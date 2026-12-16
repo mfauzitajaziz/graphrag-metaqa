@@ -24,7 +24,7 @@ RELASI_DAUN = {
     "has_tags",
 }
 
-MAKS_TRIPLE = 150
+MAKS_TRIPLE = 300
 
 
 def pilih_relasi(pertanyaan, entitas):
