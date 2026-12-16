@@ -1,0 +1,11 @@
+no,tipe,id,pertanyaan,entitas,jawaban_emas,seed
+1,Fakta satu hop,1hop-test-01824,who are the actors in Tension,Tension,Richard Basehart|Cyd Charisse|Barry Sullivan|Audrey Totter,42
+2,Fakta satu hop,1hop-test-00409,what movies was David O'Hara an actor in,David O'Hara,Fever,42
+3,Fakta satu hop,1hop-test-04508,what genre of movie is Our Day Will Come,Our Day Will Come,Drama,42
+4,Multi-hop (2 hop),2hop-test-04012,who co-wrote films with James Sallis,James Sallis,Hossein Amini,42
+5,Multi-hop (2 hop),2hop-test-03657,when were the movies directed by Leontine Sagan released,Leontine Sagan,1931,42
+6,Multi-hop (2 hop),2hop-test-02286,who acted in the films written by Paddy Chayefsky,Paddy Chayefsky,Blair Brown|Bette Davis|Julie Andrews|Ernest Borgnine|Faye Dunaway|Jean Seberg|William Holden|Barry Fitzgerald|Charles Haid|William Hurt|Robert Duvall|Bob Balaban|Clint Eastwood|James Coburn|James Garner|Lee Marvin|George C. Scott|Debbie Reynolds|Melvyn Douglas|Peter Finch,42
+7,Multi-hop (3 hop),3hop-test-12066,who are the directors of movies whose writers also wrote You Ain't Seen Nothin' Yet,You Ain't Seen Nothin' Yet,Peter Glenville|Alain Resnais,42
+8,Pengganti perbandingan: 3 hop,3hop-test-01679,what genres do the films that share actors with Equinox fall under,Equinox,Mystery|Horror|Drama|Adventure|Action|Comedy|War|Thriller,42
+9,Jawaban lebih dari satu entitas,2hop-test-12946,when did the movies directed by Mark Waters release,Mark Waters,2014|2008|2009|2011|2004,42
+10,Pengganti kendala: syarat same/share,2hop-test-02696,what are the films that have the same screenwriter of Ordinary People,Ordinary People,The Amazing Spider-Man|Other People's Money|Paper Moon|Nuts|The Sterile Cuckoo|Julia|The Effect of Gamma Rays on Man-in-the-Moon Marigolds|Bogus|White Palace|Unfaithful|Gambit|Spider-Man 2|Spider-Man 3,42
