@@ -31,7 +31,7 @@ SISTEM = (
     "You answer questions about movies. Reply with the answer only: "
     "entity names separated by |, with no explanation. "
     "If facts are provided (subject | relation | object), answer from them. "
-    "If you do not know, reply: unknown"
+    "Always give your best answer, even if you are not sure."
 )
 
 PROMPT_JUDGE = """Anda adalah penilai. Nilai apakah JAWABAN MODEL setara maknanya dengan JAWABAN EMAS untuk PERTANYAAN.

@@ -79,6 +79,13 @@ def cek_manual(df):
     # sep=None: Excel berbahasa Indonesia sering menyimpan CSV dengan titik koma
     lembar = pd.read_csv(path, sep=None, engine="python",
                          encoding="utf-8-sig", keep_default_na=False)
+    sekarang = df.set_index(["id", "konfigurasi"]).jawaban_model
+    basi = [r for r in lembar.itertuples()
+            if str(r.jawaban_model) != str(sekarang[(r.id, r.konfigurasi)])]
+    if basi:
+        print(f"\nPERINGATAN: {len(basi)} jawaban di {path} sudah berubah. "
+              "Hapus file itu, jalankan lagi, lalu periksa ulang.")
+        return
     manual = lembar.vonis_manual.str.strip().str.lower()
     terisi = manual.isin(["benar", "salah"])
     if not terisi.any():
@@ -134,6 +141,7 @@ def main():
                                  ("total", "Total")]
         }
     )
+    tabel2 = tabel2.astype(float)
     rata = tabel2.mean()
     tabel2.loc["Rata-rata"] = rata
     tabel2["Selisih (%)"] = (
