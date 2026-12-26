@@ -36,6 +36,10 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
+Jika PowerShell menolak `Activate.ps1` (*running scripts is disabled*), lewati
+aktivasi dan panggil Python di `.venv` langsung:
+`.venv\Scripts\python.exe -m pip install -r requirements.txt`.
+
 Buat file `.env` berisi API key dari https://console.groq.com (jangan di-commit):
 
 ```
@@ -54,6 +58,23 @@ data/
 ├── 2-hop/  qa_dev.txt, qa_test.txt
 └── 3-hop/  qa_dev.txt, qa_test.txt
 ```
+
+## Demo cepat (Windows)
+
+Setelah tiga langkah di atas selesai (instalasi, `.env`, dan folder `data/`),
+klik dua kali **`jalankan_demo.bat`** di folder repo. Browser akan membuka
+http://localhost:8501. Biarkan jendela hitamnya tetap terbuka selama demo.
+
+Di halaman itu: pilih salah satu dari 10 soal uji, klik **Tanyakan ke AI dengan
+dua cara**, lalu lihat (1) fakta yang diambil dari graf beserta gambarnya dan
+(2) jawaban tanpa RAG dan GraphRAG berdampingan, lengkap dengan benar/salah dan
+jumlah token. Istilah teknis dijelaskan lewat tombol 📖. Aplikasi ini
+(`app/demo_app.py`) memakai kode `src/` yang sama dengan `scripts/demo.py`,
+tidak memakai cache, dan tidak mengubah isi `results/`.
+
+Jika file `.bat` menampilkan pesan `[!]`, berarti salah satu langkah di atas
+belum dilakukan. Akun Groq gratis membatasi token per menit; beri jeda beberapa
+detik antarklik (aplikasi otomatis menunggu lalu mencoba lagi).
 
 ## Menjalankan
 
