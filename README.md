@@ -69,6 +69,7 @@ Graf (indeks) dibangun di memori setiap kali skrip dijalankan, tanpa token LLM.
 | `python scripts/06_analisis_galat.py` | Pisahkan kesalahan retrieval dan generasi |
 | `python scripts/07_token_judge.py` | Total token judge |
 | `python scripts/demo.py --no 4` | Demo langsung satu pertanyaan |
+| `streamlit run app/demo_app.py` | Demo yang sama lewat antarmuka web (pilih soal, lihat subgraf, bandingkan jawaban dan token) |
 
 Panggilan LLM disimpan di `results/log_panggilan.jsonl` dan dipakai ulang jika
 permintaannya sama persis. Hapus file itu untuk memanggil API dari awal.
