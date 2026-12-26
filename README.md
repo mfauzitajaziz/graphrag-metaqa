@@ -124,7 +124,7 @@ dan seed ada di `configs/questions.csv`. Prompt ada di `src/llm.py`.
 
 ## Video demo
 
-(tautan YouTube unlisted)
+https://youtu.be/lUHYeSGxil8 (rekaman Zoom, dipercepat 1,3×; demo dijalankan langsung dari kode di repositori)
 
 ## Penggunaan AI
 
